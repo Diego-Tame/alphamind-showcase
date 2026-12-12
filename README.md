@@ -8,6 +8,26 @@ Investing often requires coordinating portfolio data, company research, economic
 
 The platform does not execute trades or make investment decisions. It is designed to improve the investor's research process while keeping judgment and control with the user.
 
+## Product Screenshots
+
+> **Demo data notice:** All portfolio values, holdings, transactions, gains, and losses shown below are fictional demonstration data. They do not represent my personal finances or investment performance.
+
+### Portfolio Analytics
+
+![AlphaMind portfolio analytics using fictional demonstration data](assets/alphamind-portfolio-demo.png)
+
+### Research Workspace
+
+![AlphaMind company research workspace](assets/alphamind-research.png)
+
+### Macroeconomic Dashboard
+
+![AlphaMind macroeconomic dashboard using public economic data](assets/alphamind-macro.png)
+
+### Investor Education
+
+![AlphaMind guided investor education and finance glossary](assets/alphamind-learn.png)
+
 ## Why I Built It
 
 Learning how to invest responsibly can be difficult. Financial information is abundant, but it is often fragmented, technical, and presented without enough context.
@@ -73,7 +93,7 @@ I used Claude Code as a development partner while directing the product concept,
 
 AlphaMind is an actively evolving functional prototype. Current development focuses on strengthening data integrations, research workflows, portfolio analytics, valuation tools, and the overall user experience.
 
-A sanitized demonstration and selected product screenshots will be added to this repository as development continues.
+The screenshots in this repository present selected product surfaces using fictional demonstration data and public economic information.
 
 ## Source Code and Intellectual Property
 
