@@ -110,3 +110,6 @@ Copyright © 2026 Diego Tame. All rights reserved.
 Finance student at San Diego State University
 
 GitHub: [Diego Tame](https://github.com/Diego-Tame)
+
+
+**LinkedIn:** [Diego Tame](https://www.linkedin.com/in/diego-tame-95715b252/)
